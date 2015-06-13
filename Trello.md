@@ -22,7 +22,7 @@ When you create an issue, it will not be assigned to anyone. If no one in is a p
 
 #### Comments
 
-You can comment on issues. This is a good thing. Comments create a more permanent history than simply editing the card description. Plus they provide a timeline of the lifespan of the issue, or something (it's getting late. Words are hard). You can delete comments, but don't. Preserve the history! [*Insert blip about version control here*]. You can edit your comment if you made a typo. If you delete a comment and Andrew finds out about it, he will come find you and take away your TV privileges, or something. In the words of Pep 20, comments are one honking great idea, and we should do more of them. Why are we even referencing Python? This project is in Ruby. Halp.
+You can comment on issues. This is a good thing. Comments create a more permanent history than simply editing the card description. Plus they provide a useful timeline describing the progression through resolving an issue. You can delete comments, but don't. Preserve the history! [*Insert blip about version control here*]. You can edit your comment if you made a typo. If you delete a comment and Andrew finds out about it, he will come find you and take away your TV privileges, or something. In the words of Pep 20, comments are one honking great idea, and we should do more of them. Why are we even referencing Python? This project is in Ruby. Halp.
 
 #### Labels
 
