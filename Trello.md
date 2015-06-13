@@ -45,3 +45,53 @@ As far as we can tell, Trello lets anyone in the organization create a list. Ple
 ### Parents - One Happy Issue Family
 
 Earlier, we discussed using checklists to break up an issue (Card A) into itemized tasks. Sometimes, these tasks can constitute a fair amount of work. When it seems like a checklist item is too large, create a card (Card B) for it, and replace the text in the checklist of Card A with a link to the new card (Card B). Then, you should update the description of Card B to reflect that it has a parent (with a link to the parent), and you should apply the "Parent" label to Card A.
+
+## The Playbook
+
+![The Playbook](http://www.thesouledstore.com/public/theSoul/uploads/catalog/product/20150205093445-1.png)
+
+This section outlines a couple use cases for Trello, using ideas from the Basics section above. Many of these cases involve creating cards. Don't forget about the "Parent" label, if you create a card that seems to contain too much work.
+
+### The "I found a bug/have a feature idea"
+
+This one is pretty simple.
+
+1. Create a card on Trello for the bug/feature in the appropriate priority list.
+  1. The title should contain a brief but sufficient summary of what the card is for.
+  1. If more context/content is needed, put it in the description.
+  1. Apply the "Backlog" label (see the Labels section above).
+1. Decision time: who's working on this?
+  1. If you want to work on it, self-assign the card, and jump to "Somebody assigned a card to me".
+  1. If you want someone else to work on it, and know who, assign it to them. The issue is now their responsibility, but you should still check in periodically (you can "Subscribe" to cards to get notifications that they trigger).
+  1. If you have no idea who should work on it, leave it unassigned. You should probably also ask around if anyone is interested in working on it.
+
+### The "Someone else found a bug/has a feature idea"
+
+Most people probably won't have access to the Trello, so this input will likely come in the form of a GitHub issue or pull request.
+
+1. First, check GitHub and make sure the same issue has not already been reported (issues only; this doesn't make sense for PRs).
+  1. If it has, mark this one as a duplicate and close it.
+1. Next, check if there's already a card in Trello.
+  1. [How to filter cards on a board](http://help.trello.com/article/787-filtering-cards-on-a-board).
+  1. [How to search for a card on any board](http://help.trello.com/article/808-searching-for-cards-all-boards).
+1. If no card exists, create one! Follow the steps in "I found a bug/have a feature idea". You should link to the GitHub issue/PR in the description.
+  1. If it was a PR, apply the "In Review" label to the card. Also, you should assign someone to the PR, both on GitHub and Trello. This person is responsible for reviewing it.
+  1. If it was an issue, make sure the GitHub issue stays up to date with the Trello card (labels, assignee, etc). When the Trello card is archived, the GitHub issue should also be closed.
+
+### The "Somebody assigned a card to me"
+
+Hooray, something to do!
+
+1. If you really shouldn't be working on this, add a comment and reassign it to someone else. But do see Andrew's spiel about issue tag.
+1. When you're ready to get started, change the status from "Backlog" to "In Progress".
+1. Hack hack hack
+  1. If you have questions or want input from others, make a comment on the card.
+1. When you've finished hacking (you wrote tests, right?), submit a PR on GitHub following our PR workflow. Change the Trello card from "In Progress" to "In Review". Assign someone to the PR. This person is responsible for reviewing your changes. The card on Trello remains assigned to you, though.
+1. Get feedback and update your PR accordingly. Repeat this process until you get a :+1: or :shipit: from the reviewer.
+1. If you have push access, merge your change. If not, someone else will merge it for you.
+  1. If you don't have access and "someone else" is dragging their heels, pester people until it gets merged.
+1. Change the Trello card status from "In Review" to "Shipped" and archive the card.
+
+### The "We don't want this one anymore"
+
+Sometimes, an issue becomes invalid (see the "Discarded" label in the "Labels" section for why this may happen). When this happens, add a comment to the card explaining why the issue is being discarded, then apply the "Discarded" label and archive the card.
