@@ -1,5 +1,14 @@
 This page outlines how we are using Trello to serve as an issue tracker for this project. We want to document the process hoping that it will messed up less easily.
 
+## Table of Contents
+
+1. [Introduction](#introduction)
+1. [Basics](#basics)
+  1. [Cards](#cards)
+  1. [Lists](#lists)
+  1. [Parents - One Happy Issue Family](#parents---one-happy-issue-family)
+1. [The Playbook](#the-playbook)
+
 ## Introduction
 
 That's right. We're using Trello (*sigh*). We have a private organization set up on the site, so access is going to be a bit of an issue, so email [Andrew](mailto:mason@case.edu) or [Adam](mailto:adam@case.edu).
