@@ -20,3 +20,7 @@ You'll need the following setup on your system to start working:
 1. Create a pull request on GitHub
   1. Address any feedback you get on the PR
   1. Then an owner will merge in your work!
+
+## Trello
+
+If you're a core contributor, see the information on [how we use Trello](https://github.com/hacsoc/hack_cwru/wiki/Trello).
