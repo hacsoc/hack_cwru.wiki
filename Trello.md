@@ -57,8 +57,6 @@ Earlier, we discussed using checklists to break up an issue (Card A) into itemiz
 
 ## The Playbook
 
-![The Playbook](http://www.thesouledstore.com/public/theSoul/uploads/catalog/product/20150205093445-1.png)
-
 This section outlines a couple use cases for Trello, using ideas from the Basics section above. Many of these cases involve creating cards. Don't forget about the "Parent" label, if you create a card that seems to contain too much work.
 
 ### The "I found a bug/have a feature idea"
